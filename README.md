@@ -1,16 +1,16 @@
-# Araç Kiralama Yönetim Sistemi
-Bu proje, Python ve Tkinter kullanılarak geliştirilmiş, araç envanterini ve kiralama süreçlerini yöneten bir masaüstü uygulamasıdır.
+# Car Rental Management System
+This project is a desktop application developed using Python and Tkinter to manage vehicle inventories and rental processes.
 
-# Özellikler
-Görsel Envanter: Araçların fotoğrafları ve teknik bilgileri dinamik olarak listelenir.
+# Features
+Visual Inventory: Vehicle images and technical specifications are listed dynamically.
 
-Kiralama Mantığı: Günlük ücret hesaplama ve müsaitlik durumu kontrolü.
+Rental Logic: Daily fee calculation and real-time availability tracking.
 
-Kullanıcı Dostu Arayüz: Modern bileşenlerle tasarlanmış yönetim paneli.
+User-Friendly Interface: A management panel designed with modern visual components.
 
-# Kullanılan Teknolojiler
+# Technologies Used
 Python 3.x
 
-Tkinter: GUI (Grafiksel Kullanıcı Arayüzü) tasarımı için.
+Tkinter: For GUI (Graphical User Interface) design.
 
-Pillow (PIL): Görüntü işleme ve araç görsellerinin optimizasyonu için.
+Pillow (PIL): For image processing and optimizing vehicle visuals.
